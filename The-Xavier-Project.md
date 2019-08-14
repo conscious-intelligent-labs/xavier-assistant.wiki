@@ -1,0 +1,7 @@
+The Xavier Project is an open-source AI voice assistant designed to be powerful, light-weight, and privacy oriented. Xavier's core functionality is built from the following:
+
+The Mouth - Text-To-Speech (TTS) Engine to output audio responses, using mimic1 for off-line speech synthesis and moving forward, mimic2 as an option for network-based speech synthesis with a higher quality voice. More information about mimic can be found at https://github.com/MycroftAI
+
+The Ears - We incorporate keyword detection from the Snowboy Decoder from kitt.ai for fast, private, off-line functionality, with the use of network-based Natural Language Processing (NLP) Speech-To-Text (STT) Engines like the google web speech API when speech recognition is necessary or desired. More information on Snowboy can be found at https://github.com/kitt-ai/snowboy and more information about the SpeechRecognition module can be found at https://pypi.org/project/SpeechRecognition/
+
+Extended functionality builds Xavier's Brain using these tools as well other modules and libraries as needed. New skills are constantly being worked on, so take a look at the dependencies and skills pages to get more information about the currently available skills as well as those under development, and any additional dependencies they may introduce.
