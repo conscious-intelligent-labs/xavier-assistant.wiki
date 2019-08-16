@@ -36,7 +36,7 @@ Commands will vary based on the built-in package manager in your distribution.
 
 # Step 3 - Test it out
 ` $ ./mimic -t TEXT`
-**Example**
+### Example
 ` $ ./mimic -t "Hello there, my name is Xavier, how are you doing today?"`
 
 
