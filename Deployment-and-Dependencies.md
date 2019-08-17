@@ -19,6 +19,7 @@ Commands will vary based on the built-in package manager in your distribution.
 ` $ brew install pkg-config automake libtool portaudio pcre2`
 
 # Step 2 - Build Mimic
+## This process is the same on linux and MacOS
 ### Clone GitHub repository
 ` $ git clone https://github.com/MycroftAI/mimic1.git`
 ### Navigate to mimic directory
@@ -38,6 +39,17 @@ Commands will vary based on the built-in package manager in your distribution.
 ` $ ./mimic -t TEXT`
 ### Example
 ` $ ./mimic -t "Hello there, my name is Xavier, how are you doing today?"`
+# Step 4 - Add mimic to PATH
+## On Linux
+edit ~/.bashrc and append the `export PATH=/usr/bin:/usr/local/bin...` line to include the path to the cloned mimic1 directory before "$PATH"
+### Example
+`~/git/mimic1`
+
+## On Mac OSx
+edit ~/.bash_profile to include the line: `export PATH=$PATH:[Path to cloned directory]`
+### Example
+` export PATH=$PATH:~/git/mimic1`
+
 
 
 
